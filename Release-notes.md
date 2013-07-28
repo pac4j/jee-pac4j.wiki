@@ -1,5 +1,6 @@
-**Version 1.1.0 :**
+**Version 1.0.1 :**
 - a previous authentication is not overriden by a new failed one (like Spring Security's behaviour)
+- based on pac4j 1.4.1 : new LinkedIn OAuth 2.0 provider and Google OpenID provider
 
 **Version 1.0.0 :**
 - This is the first version of the library, based on pac4j 1.4.0 to have OAuth, CAS, OpenID and HTTP supports
