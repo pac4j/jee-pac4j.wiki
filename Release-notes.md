@@ -1,3 +1,7 @@
+**Version 1.0.2 :**
+- callback urls can be dynamically computed according to the current host and port
+- added PayPal support (OAuth 2.0)
+
 **Version 1.0.1 :**
 - a previous authentication is not overriden by a new failed one (like Spring Security's behaviour)
 - based on pac4j 1.4.1 : new LinkedIn OAuth 2.0 provider and Google OpenID provider
