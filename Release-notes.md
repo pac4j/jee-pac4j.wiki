@@ -3,6 +3,7 @@
 - added PayPal support (OAuth 2.0)
 - remove myopenid.com support
 - add vk.com support
+- add Foursquare support
 
 **Version 1.0.1 :**
 - a previous authentication is not overriden by a new failed one (like Spring Security's behaviour)
