@@ -1,3 +1,6 @@
+**Version 1.0.3 :**
+- add Bitbucket support
+
 **Version 1.0.2 :**
 - callback urls can be dynamically computed according to the current host and port
 - added PayPal support (OAuth 2.0)
