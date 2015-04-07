@@ -1,3 +1,10 @@
+**Version 1.1.0**:
+- Handle stateless (REST) calls
+- Improve roles management
+- Remove Google OpenID support
+- Add Strava (OAuth 2) support
+- Add OpenID Connect support
+
 **Version 1.0.4:**
 - Update to pac4j 1.6.0 (new Google App Engine module, support for Yahoo with OpenID, Support for ORCiD / OAuth)
 - Upgrade to Java 6
