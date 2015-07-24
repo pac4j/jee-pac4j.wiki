@@ -1,3 +1,6 @@
+**Version 1.1.1**:
+- Filters can be instantiated by DI (Spring)
+
 **Version 1.1.0**:
 - Handle stateless (REST) calls
 - Improve roles management
