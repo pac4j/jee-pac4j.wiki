@@ -1,3 +1,10 @@
+**Version 1.2.0**:
+- Upgrade to Java 7
+- Upgrade to pac4j v1.8: REST support, manage authorizations via Authorizer
+- Fully support DI
+- Allow multiple clients on the same url
+- Optional usage of the session (information may only be stored/retrieved from request, for REST support)
+
 **Version 1.1.1**:
 - Filters can be instantiated by DI (Spring)
 
