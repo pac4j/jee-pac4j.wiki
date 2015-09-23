@@ -1,9 +1,9 @@
 **Version 1.2.0**:
 - Upgrade to Java 7 / Servlet 3
-- Upgrade to pac4j v1.8: REST support (basic auth, header, request parameter, IP), new authentication mechanisms (LDAP, JWT, SQL, MongoDB), authorizations
+- Upgrade to pac4j v1.8: REST support (basic auth, header, request parameter, IP), new authentication mechanisms (LDAP, JWT, SQL, MongoDB, Stormpath), authorizations
 - Full DI support
 - Application logout support
-- Url protection by multiple clients
+- A specific client can be dynamically selected for authentication
 
 **Version 1.1.1**:
 - Filters can be instantiated by DI (Spring)
