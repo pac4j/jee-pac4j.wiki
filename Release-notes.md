@@ -1,5 +1,14 @@
 See the [pac4j release notes](https://github.com/pac4j/pac4j/wiki/Versions) as well.
 
+**Version 1.2.1** (based on pac4j v1.8.1):
+- More authorizers: IP check, HTTP method check, profile type verification, Spring Security like security filters (cache control, Xframe…)
+- Updated CSRF protection support
+- Path exclusions support
+- new AnonymousClient for advanced use cases
+- Updated SAML and OpenID Connect supports
+- new session store mechanism
+- Customizable callback urls
+
 **Version 1.2.0**:
 - Upgrade to Java 7 / Servlet 3
 - Upgrade to pac4j v1.8: REST support (basic auth, header, request parameter, IP), new authentication mechanisms (LDAP, JWT, SQL, MongoDB, Stormpath), authorizations
