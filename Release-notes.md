@@ -5,7 +5,7 @@ See the [pac4j release notes](https://github.com/pac4j/pac4j/wiki/Versions) as w
 - Updated CSRF protection support
 - Path exclusions support
 - new AnonymousClient for advanced use cases
-- Updated CAS, SAML and OpenID Connect supports
+- Updated OAuth, CAS, SAML and OpenID Connect supports
 - new session store mechanism
 - Customizable callback urls
 
