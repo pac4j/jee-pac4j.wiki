@@ -3,6 +3,7 @@ See the [pac4j release notes](https://github.com/pac4j/pac4j/wiki/Versions) as w
 **Version 1.3.0 (based on pac4j v1.9)**:
 - Upgrade to Java 8, Servlet 3.1
 - Multi-profiles support
+- Protection against session fixation attacks"
 - `RequiresAuthenticationFilter` becomes `SecurityFilter`
 
 **Version 1.2.1** (based on pac4j v1.8.1):
