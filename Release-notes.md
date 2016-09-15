@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 1.3.2**:
+- Upgrade to pac4j v1.9.2
+
 **Version 1.3.1**:
 - Upgrade to pac4j v1.9.1
 
@@ -17,8 +20,8 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 - Path exclusions support
 - new AnonymousClient for advanced use cases
 - Updated OAuth, CAS, SAML and OpenID Connect supports
-- new session store mechanism
-- Customizable callback urls
+- new session stores mechanism
+- Customizable callback URLs
 
 **Version 1.2.0**:
 - Upgrade to Java 7 / Servlet 3
@@ -45,7 +48,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 - add Bitbucket support
 
 **Version 1.0.2:**
-- callback urls can be dynamically computed according to the current host and port
+- callback URLs can be dynamically computed according to the current host and port
 - added PayPal support (OAuth 2.0)
 - remove myopenid.com support
 - add vk.com support
@@ -53,7 +56,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 - add SAML support
 
 **Version 1.0.1:**
-- a previous authentication is not overriden by a new failed one (like Spring Security's behaviour)
+- a previous authentication is not overridden by a new failed one (like Spring Security's behaviour)
 - based on pac4j 1.4.1 : new LinkedIn OAuth 2.0 provider and Google OpenID provider
 
 **Version 1.0.0:**
