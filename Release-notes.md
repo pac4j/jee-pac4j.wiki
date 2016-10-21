@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 1.3.3**:
+- Upgrade to pac4j v1.9.4 (security fix)
+
 **Version 1.3.2**:
 - Upgrade to pac4j v1.9.2 (improved CAS, JWT and OpenID Connect supports)
 
