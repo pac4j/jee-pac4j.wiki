@@ -1,5 +1,9 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 2.0.0**:
+- Upgrade to pac4j v2.0.0
+- `ApplicationLogoutFilter` is renamed `LogoutFilter` and handles both application and identity provider logouts
+
 **Version 1.3.3**:
 - Upgrade to pac4j v1.9.4 (security fix)
 
