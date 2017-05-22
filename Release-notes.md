@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 2.1.0**:
+- Add constructors to the filters
+
 **Version 2.0.0**:
 - Upgrade to pac4j v2.0.0
 - `ApplicationLogoutFilter` becomes `LogoutFilter` and handles both application and identity provider logouts
