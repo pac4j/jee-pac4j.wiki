@@ -1,7 +1,7 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
 **Version 2.1.0**:
-- Add constructors to the filters
+- Add several constructors to the filters for programmatic definition
 
 **Version 2.0.0**:
 - Upgrade to pac4j v2.0.0
