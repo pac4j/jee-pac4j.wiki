@@ -1,5 +1,11 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 3.0.0**:
+- Update to pac4j v2.1
+- The `FilterHelper` can be used to programmatically define filters and mappings
+- The `WebContext` and the `ProfileManager` are automatically produced by the Pac4jProducer and the HttpServletResponseProducer (based on JSF)
+- A new demo (CDI+JSF) is available: `j2e-pac4j-cdi-demo`
+
 **Version 2.1.0**:
 - Add several constructors to the filters for programmatic definition
 
