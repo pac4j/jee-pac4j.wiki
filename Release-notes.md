@@ -1,5 +1,9 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 4.0.0**:
+- Upgrade to pac4j v3.0
+- the HTTP servlet request is populated with the "pac4j principal"
+
 **Version 3.0.0**:
 - Update to pac4j v2.1
 - The `FilterHelper` can be used to programmatically define filters and mappings
