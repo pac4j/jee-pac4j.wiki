@@ -15,4 +15,4 @@
 
 * [Release notes](https://github.com/pac4j/j2e-pac4j/wiki/Release-Notes)
 * [Migration guide](https://github.com/pac4j/j2e-pac4j/wiki/Migration-guide)
-* [Under development](https://github.com/pac4j/j2e-pac4j/wiki/Under-development)
+* [Next version](https://github.com/pac4j/j2e-pac4j/wiki/Next-version)
