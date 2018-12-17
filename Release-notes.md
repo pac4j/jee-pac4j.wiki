@@ -1,5 +1,9 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 5.0.0**:
+- Updated to pac4j v4
+- Renamed J2E to JEE
+
 **Version 4.1.0**:
 - Upgrade to pac4j v3.3
 - Logics defined at the `Config` level are taken before the filter ones if they exist
