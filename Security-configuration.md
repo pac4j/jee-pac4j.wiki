@@ -36,7 +36,7 @@ public class DemoConfigFactory implements ConfigFactory {
 }
 ```
 
-See a [full example here](https://github.com/pac4j/j2e-pac4j-demo/blob/master/src/main/java/org/pac4j/demo/j2e/DemoConfigFactory.java).
+See a [full example here](https://github.com/pac4j/jee-pac4j-demo/blob/master/src/main/java/org/pac4j/demo/jee/DemoConfigFactory.java).
 
 Or produced via CDI:
 
