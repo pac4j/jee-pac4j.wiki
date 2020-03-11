@@ -1,3 +1,7 @@
+### -> 5.0
+
+The `setConfig` and `getConfig` methods are now named `setSharedConfig` and `getSharedConfig`.
+
 ### 2.0 -> 3.0
 
 The `FilterHelper` can be used to programmatically define filters and mappings, using an injected `Config`.
