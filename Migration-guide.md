@@ -1,5 +1,7 @@
 ### -> 5.0
 
+Version 4.x of pac4j is now required.
+
 The `setConfig` and `getConfig` methods are now named `setSharedConfig` and `getSharedConfig`.
 
 ### 2.0 -> 3.0
