@@ -18,13 +18,18 @@ The following options are available:
 - if the `client_name` request parameter is provided, only this client (if it exists in the `clients`) is selected.
 
 3) `authorizers` (optional): the list of authorizer names (separated by commas) used to check authorizations:
-- if the `authorizers` is blank or not defined, no authorization is checked
+- if the `authorizers` is blank or not defined, no authorization is checked and only the `csrfCheck` authorizer is applied
 - the following authorizers are available by default (without defining them in the configuration):
   * `isFullyAuthenticated` to check if the user is authenticated but not remembered, `isRemembered` for a remembered user, `isAnonymous` to ensure the user is not authenticated, `isAuthenticated` to ensure the user is authenticated (not necessary by default unless you use the `AnonymousClient`)
-  * `hsts` to use the `StrictTransportSecurityHeader` authorizer, `nosniff` for `XContentTypeOptionsHeader`, `noframe` for `XFrameOptionsHeader `, `xssprotection` for `XSSProtectionHeader `, `nocache` for `CacheControlHeader ` or `securityHeaders` for the five previous authorizers
-  * `csrfToken` to use the `CsrfTokenGeneratorAuthorizer` with the `DefaultCsrfTokenGenerator` (it generates a CSRF token and saves it as the `pac4jCsrfToken` request attribute and in the `pac4jCsrfToken` cookie), `csrfCheck` to check that this previous token has been sent as the `pac4jCsrfToken` header or parameter in a POST request and `csrf` to use both previous authorizers.
+  * `csrfCheck` to check that the CSRF token has been sent as the `pac4jCsrfToken` header or parameter in a POST request.
 
-4) `matchers` (optional): the list of matcher names (separated by commas) that the request must satisfy to check authentication / authorizations
+4) `matchers` (optional): the list of matcher names (separated by commas) that the request must satisfy to check authentication/authorizations:
+- if the `matchers` is blank or not defined, it is satisfied and the `securityHeaders,csrfToken` matchers are applied
+- the following matchers are available by default (without defining them in the configuration):
+  * `hsts` to use the `StrictTransportSecurityMatcher` authorizer, `nosniff` for `XContentTypeOptionsMatcher`, `noframe` for `XFrameOptionsMatcher`, `xssprotection` for `XSSProtectionMatcher`, `nocache` for `CacheControlMatcher` or `securityHeaders` for the five previous authorizers
+  * `csrfToken` to use the `CsrfTokenGeneratorMatcher` with the `DefaultCsrfTokenGenerator` (it generates a CSRF token and saves it as the `pac4jCsrfToken` request attribute and in the `pac4jCsrfToken` cookie)
+  * `allowAjaxRequests` to allow CORS requests
+  * `get`, `put`, `post`, `delete` to allow the associated HTTP methods.
 
 5) `multiProfile` (optional): it indicates whether multiple authentications (and thus multiple profiles) must be kept at the same time (`false` by default).
 
