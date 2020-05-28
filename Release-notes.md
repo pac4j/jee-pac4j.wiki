@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 5.0.1**:
+- Update to pac4j v4.0.2
+
 **Version 5.0.0**:
 - Updated to pac4j v4
 - Renamed J2E to JEE
