@@ -1,6 +1,4 @@
-You need to define the authentication mechanisms (`Client`) and authorization checks (`Authorizer`) you want.
-
-The configuration (`org.pac4j.core.config.Config`) contains all the clients and authorizers required by the application to handle security.
+You need to define the [security configuration](http://www.pac4j.org/docs/config.html): authentication, authorization, ...
 
 It can be built via a configuration factory (`org.pac4j.core.config.ConfigFactory`) if the `configFactory` servlet parameter is used:
 
@@ -92,7 +90,3 @@ public class SecurityConfig {
 ```
 
 See a [full example here](https://github.com/pac4j/j2e-pac4j-cdi-demo/blob/master/src/main/java/org/pac4j/demo/jee/SecurityConfig.java).
-
-`http://localhost:8080/callback` is the url of the callback endpoint, which is only necessary for indirect clients.
-
-Notice that you can define specific [matchers](http://www.pac4j.org/docs/matchers.html) via the `addMatcher(name, Matcher)` method.
