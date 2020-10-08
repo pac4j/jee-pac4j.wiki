@@ -2,8 +2,6 @@ You need to define a logout endpoint using the `LogoutFilter` to handle logout.
 
 **>> Read the [documentation](http://www.pac4j.org/docs/logout-endpoint.html) to understand its behavior and the available options.**
 
-The default components are: `JEESessionStore.INSTANCE`, `JEEHttpActionAdapter.INSTANCE`, `DefaultLogoutLogic.INSTANCE` and `JEEContextFactory.INSTANCE`.
-
 Notice that you may also use the `configFactory` servlet parameter to define the security configuration.
 
 The `LogoutFilter` can be defined in the `web.xml` file:
@@ -46,3 +44,5 @@ public class WebConfig {
     }
 }
 ```
+
+The default internal components are: `JEESessionStore.INSTANCE`, `JEEHttpActionAdapter.INSTANCE`, `DefaultLogoutLogic.INSTANCE` and `JEEContextFactory.INSTANCE`.
