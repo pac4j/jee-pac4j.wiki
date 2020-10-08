@@ -1,8 +1,10 @@
 You need to define a callback endpoint via the `CallbackFilter` only for web applications (that is for `IndirectClient`).
 
-See the [documentation](http://www.pac4j.org/docs/callback-endpoint.html).
+**Read the [documentation](http://www.pac4j.org/docs/callback-endpoint.html) to understand its behavior and the available options.**
 
-Notice that you may use the `configFactory` servlet parameter to define the security configuration.
+The default components are: `JEESessionStore.INSTANCE`, `JEEHttpActionAdapter.INSTANCE`, `DefaultCallbackLogic.INSTANCE` and `JEEContextFactory.INSTANCE`.
+
+Notice that you may also use the `configFactory` servlet parameter to define the security configuration.
 
 The `CallbackFilter` can be defined in the `web.xml` file:
 
@@ -21,7 +23,7 @@ The `CallbackFilter` can be defined in the `web.xml` file:
 </filter-mapping>
 ```
 
-or using CDI and the `FilterHelper`:
+or using CDI and the `org.pac4j.jee.util.FilterHelper`:
 
 ```java
 @Named
