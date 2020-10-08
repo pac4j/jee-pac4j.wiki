@@ -2,8 +2,6 @@ You need to define a callback endpoint using the `CallbackFilter` only for web a
 
 **>> Read the [documentation](http://www.pac4j.org/docs/callback-endpoint.html) to understand its behavior and the available options.**
 
-The default components are: `JEESessionStore.INSTANCE`, `JEEHttpActionAdapter.INSTANCE`, `DefaultCallbackLogic.INSTANCE` and `JEEContextFactory.INSTANCE`.
-
 Notice that you may also use the `configFactory` servlet parameter to define the security configuration.
 
 The `CallbackFilter` can be defined in the `web.xml` file:
@@ -68,3 +66,5 @@ and the specific bean in the `application-context.xml` file:
   <property name="defaultUrl" value="/" />
 </bean>
 ```
+
+The default internal components are: `JEESessionStore.INSTANCE`, `JEEHttpActionAdapter.INSTANCE`, `DefaultCallbackLogic.INSTANCE` and `JEEContextFactory.INSTANCE`.
