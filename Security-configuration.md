@@ -1,6 +1,6 @@
 You need to define the security configuration in a `Config` component (authentication and authorization mechanisms).
 
-**Read the [documentation]http://www.pac4j.org/docs/config.html).**
+**Read the [documentation](http://www.pac4j.org/docs/config.html).**
 
 1. It can be built via a configuration factory (`org.pac4j.core.config.ConfigFactory`):
 
