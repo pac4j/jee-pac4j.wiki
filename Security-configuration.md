@@ -1,6 +1,6 @@
-You need to define the [security configuration](http://www.pac4j.org/docs/config.html): authentication, authorization, ...
+You need to define the security configuration in a [`Config`](http://www.pac4j.org/docs/config.html) component (authentication and authorization mechanisms).
 
-It can be built via a configuration factory (`org.pac4j.core.config.ConfigFactory`) if the `configFactory` servlet parameter is used:
+1. It can be built via a configuration factory (`org.pac4j.core.config.ConfigFactory`):
 
 ```java
 public class DemoConfigFactory implements ConfigFactory {
@@ -34,9 +34,18 @@ public class DemoConfigFactory implements ConfigFactory {
 }
 ```
 
+if the `configFactory` servlet parameter is used
+
+```xml
+   <init-param>
+      <param-name>configFactory</param-name>
+      <param-value>org.pac4j.demo.jee.DemoConfigFactory</param-value>
+   </init-param>
+```
+
 See a [full example here](https://github.com/pac4j/jee-pac4j-demo/blob/master/src/main/java/org/pac4j/demo/jee/DemoConfigFactory.java).
 
-Or produced via CDI:
+2. Or produced via CDI:
 
 ```java
 @Dependent
