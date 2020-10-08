@@ -49,4 +49,4 @@ public class WebConfig {
 }
 ```
 
-The default internal components are: `JEESessionStore.INSTANCE`, `JEEHttpActionAdapter.INSTANCE`, `DefaultSecurityLogic.INSTANCE` and `JEEContextFactory.INSTANCE`.
+The default internal components of the `SecurityFilter` are: `JEESessionStore.INSTANCE`, `JEEHttpActionAdapter.INSTANCE`, `DefaultSecurityLogic.INSTANCE` and `JEEContextFactory.INSTANCE`.
