@@ -40,7 +40,6 @@ public class WebConfig {
 
         final CallbackFilter callbackFilter = new CallbackFilter(config, "/");
         callbackFilter.setRenewSession(true);
-        callbackFilter.setMultiProfile(true);
         filterHelper.addFilterMapping("callbackFilter", callbackFilter, "/callback");
 
         ...
