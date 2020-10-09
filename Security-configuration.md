@@ -45,6 +45,8 @@ if the `configFactory` servlet parameter is used:
    </init-param>
 ```
 
+Notice that this `configFactory` servlet parameter only needs to be defined for one filter as the configuration will be shared between all filters.
+
 See a [full example here](https://github.com/pac4j/jee-pac4j-demo/blob/master/src/main/java/org/pac4j/demo/jee/DemoConfigFactory.java).
 
 2. Or produced via CDI:
