@@ -2,7 +2,7 @@ You need to define a callback endpoint using the `CallbackFilter` only for web a
 
 **>> Read the [documentation](http://www.pac4j.org/docs/callback-endpoint.html) to understand its behavior and the available options.**
 
-Notice that you may also use the `configFactory` servlet parameter to define the security configuration.
+The available options can be set via setters and servlet parameters. Yet, there is no `config` servlet parameter, the `configFactory` servlet parameter may be used instead to define a [configuration](wiki/Security-configuration).
 
 The `CallbackFilter` can be defined in the `web.xml` file:
 
