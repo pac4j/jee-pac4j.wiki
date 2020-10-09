@@ -5,16 +5,16 @@ In particular it is possible to retrieve a `Principal` via `getUserPrincipal()` 
 
 ### 2) Using the `ProfileManager`
 
-Alternatively, you can get the profile of the authenticated user using `profileManager.get(true)` (`false` not to use the session, but only the current HTTP request).
-You can test if the user is authenticated using `profileManager.isAuthenticated()`.
-You can get all the profiles of the authenticated user (if ever multiple ones are kept) using `profileManager.getAll(true)`.
+Alternatively, you can get the profile of the authenticated user using the `ProfileManager`.
+
+**>> Read the [documentation](http://www.pac4j.org/docs/profile-manager.html) of the `ProfileManager` component**.
 
 Example:
 
 ```java
-WebContext context = new J2EContext(request, response);
+WebContext context = new JEEContext(request, response);
 ProfileManager manager = new ProfileManager(context);
-Optional<CommonProfile> profile = manager.get(true);
+Optional<UserProfile> profile = manager.getProfile();
 ```
 
 or
@@ -31,13 +31,7 @@ public class ProfileView {
     private ProfileManager profileManager;
 
     public Object getProfile() {
-        return profileManager.get(true).orElse(null);
+        return profileManager.getProfile().orElse(null);
     }
 }
-```
-
-The retrieved profile is at least a `CommonProfile`, from which you can retrieve the most common attributes that all profiles share. But you can also cast the user profile to the appropriate profile according to the provider used for authentication. For example, after a Facebook authentication:
-
-```java
-FacebookProfile facebookProfile = (FacebookProfile) commonProfile;
 ```
