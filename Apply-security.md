@@ -2,7 +2,7 @@ You can protect (authentication + authorization) the URLs of your JEE applicatio
 
 **>> Read the [documentation](http://www.pac4j.org/docs/security-filter.html) to understand its behavior and the available options.**
 
-Notice that you may also use the `configFactory` servlet parameter to define the security configuration.
+The available options can be set via setters and servlet parameters. Yet, there is no `config` servlet parameter, the `configFactory` servlet parameter may be used instead to define a [configuration](/pac4j/jee-pac4j/wiki/Security-configuration).
 
 The `SecurityFilter` can be defined in the `web.xml` file:
 
