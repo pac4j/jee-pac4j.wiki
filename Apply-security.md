@@ -1,4 +1,4 @@
-You can protect (authentication + authorization) the URLs of your JEE application by using the `SecurityFilter`.
+You can protect (authentication + authorization) the URLs of web application/services by using the `SecurityFilter`.
 
 **>> Read the [documentation](http://www.pac4j.org/docs/security-filter.html) to understand its behavior and the available options.**
 
