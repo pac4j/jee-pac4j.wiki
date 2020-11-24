@@ -1,4 +1,4 @@
-You need to define a callback endpoint using the `CallbackFilter` only for web applications (that is for `IndirectClient`).
+You need to define a callback endpoint using the `CallbackFilter` only for web applications (that is for `IndirectClient`). The callback endpoint must not be protected.
 
 **>> Read the [documentation](http://www.pac4j.org/docs/callback-endpoint.html) to understand its behavior and the available options.**
 
