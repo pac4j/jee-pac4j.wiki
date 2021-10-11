@@ -1,6 +1,6 @@
 The next version 6.0.1-SNAPSHOT is under development.
 
-Maven artifacts are built via Github Actions and available in the [Sonatype snapshots repository](https://oss.sonatype.org/content/repositories/snapshots/org/pac4j). This repository must be added in the Maven `pom.xml` file for example:
+Maven artifacts are built via Github Actions and available in the Sonatype snapshots repository. This repository must be added in the Maven `pom.xml` file for example:
 
 ```xml
 <repositories>
