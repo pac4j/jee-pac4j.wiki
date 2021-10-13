@@ -9,7 +9,7 @@ The `SecurityFilter` can be defined in the `web.xml` file:
 ```xml
 <filter>
   <filter-name>FacebookAdminFilter</filter-name>
-  <filter-class>org.pac4j.j2e.filter.SecurityFilter</filter-class>
+  <filter-class>org.pac4j.jee.filter.SecurityFilter</filter-class>
   <init-param>
     <param-name>configFactory</param-name>
     <param-value>org.pac4j.demo.j2e.DemoConfigFactory</param-value>
