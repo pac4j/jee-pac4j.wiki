@@ -9,7 +9,7 @@ The `CallbackFilter` can be defined in the `web.xml` file:
 ```xml
 <filter>
   <filter-name>callbackFilter</filter-name>
-  <filter-class>org.pac4j.j2e.filter.CallbackFilter</filter-class>
+  <filter-class>org.pac4j.jee.filter.CallbackFilter</filter-class>
   <init-param>
     <param-name>defaultUrl</param-name>
     <param-value>/</param-value>
