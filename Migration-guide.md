@@ -1,3 +1,7 @@
+### -> 6.1
+
+The `pac4j-jee` artifact is pulled instead of the `pac4j-core` artifact.
+
 ### -> 6.0
 
 Version 5.x of pac4j is now required. JDK 11 is required too.
