@@ -1,3 +1,7 @@
+### -> 7.x
+
+The `pac4j-javaee` / `jakartaee-pac4j` artifact is pulled instead of the `pac4j-jee` artifact: JEE components are now in the `org.pac4j.jee` package.
+
 ### -> 6.1
 
 The `pac4j-jee` artifact is pulled instead of the `pac4j-core` artifact.
