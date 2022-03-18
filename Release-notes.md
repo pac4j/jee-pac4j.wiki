@@ -1,7 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
-**Version 6.1.0**:
-- Update to pac4j v5.2 (pulls `pac4j-jee`)
+**Version 7.0.0**:
+- Update to pac4j v5.4 and split into two modules: `javaee-pac4j` (based on `pac4j-javaee`) and `jakartaee-pac4j`(based on `pac4j-jakartaee`)
+
 **Version 6.1.0**:
 - Update to pac4j v5.2 (pulls `pac4j-jee`)
 
