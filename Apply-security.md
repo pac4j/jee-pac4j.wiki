@@ -18,6 +18,10 @@ The `SecurityFilter` can be defined in the `web.xml` file:
     <param-name>clients</param-name>
     <param-value>FacebookClient</param-value>
   </init-param>
+  <init-param>
+    <param-name>authorizers</param-name>
+    <param-value>isAuthenticated</param-value>
+  </init-param>
 </filter>
 <filter-mapping>
   <filter-name>FacebookAdminFilter</filter-name>
