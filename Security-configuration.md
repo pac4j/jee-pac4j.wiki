@@ -2,7 +2,7 @@ You need to define the security configuration (authentication and authorization 
 
 **>> Read the [documentation](http://www.pac4j.org/docs/config.html) of the `Config` component**.
 
-1. It can be built via a configuration factory (`org.pac4j.core.config.ConfigFactory`):
+### 1) It can be built via a configuration factory (`org.pac4j.core.config.ConfigFactory`):
 
 ```java
 public class DemoConfigFactory implements ConfigFactory {
@@ -49,7 +49,7 @@ Notice that this `configFactory` servlet parameter only needs to be defined for 
 
 See a [full example here](https://github.com/pac4j/jee-pac4j-demo/blob/master/src/main/java/org/pac4j/demo/jee/DemoConfigFactory.java).
 
-2. Or produced via CDI:
+### 2) Or produced via CDI:
 
 ```java
 @Dependent
@@ -103,3 +103,27 @@ public class SecurityConfig {
 ```
 
 See a [full example here](https://github.com/pac4j/j2e-pac4j-cdi-demo/blob/master/src/main/java/org/pac4j/demo/jee/SecurityConfig.java).
+
+### 3) Or it can be defined in a `shiro.ini` file for a Shiro webapp:
+
+```properties
+[main]
+############################################################################
+# CONFIG:
+############################################################################
+oidcConfig = org.pac4j.oidc.config.OidcConfiguration
+oidcConfig.clientId = 167480702619-8e1lo80dnu8bpk3k0lvvj27noin97vu9.apps.googleusercontent.com
+oidcConfig.secret =MhMme_Ik6IH2JMnAT6MFIfee
+oidcConfig.useNonce = true
+
+googleOidClient = org.pac4j.oidc.client.GoogleOidcClient
+googleOidClient.configuration = $oidcConfig
+googleOidClient.authorizationGenerator = $roleAdminAuthGenerator
+
+...
+
+clients.callbackUrl = http://localhost:8080/callback
+clients.clients = $googleOidClient,$saml2Client,$directBasicAuthClient
+```
+
+See a [full example here](https://github.com/pac4j/buji-pac4j-demo/blob/master/src/main/resources/shiro.ini)
