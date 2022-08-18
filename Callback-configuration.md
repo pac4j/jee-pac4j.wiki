@@ -4,6 +4,8 @@ You need to define a callback endpoint using the `CallbackFilter` only for web a
 
 The available options can be set via setters and servlet parameters. Yet, there is no `config` servlet parameter, the `configFactory` servlet parameter may be used instead to define a [configuration](/pac4j/jee-pac4j/wiki/Security-configuration).
 
+### 1) `web.xml`
+
 The `CallbackFilter` can be defined in the `web.xml` file:
 
 ```xml
@@ -20,6 +22,8 @@ The `CallbackFilter` can be defined in the `web.xml` file:
   <url-pattern>/callback</url-pattern>
 </filter-mapping>
 ```
+
+### 2) CDI
 
 or using CDI and the `org.pac4j.jee.util.FilterHelper`:
 
@@ -65,6 +69,19 @@ and the specific bean in the `application-context.xml` file:
 <bean id="callbackFilter" class="org.pac4j.j2e.filter.CallbackFilter">
   <property name="defaultUrl" value="/" />
 </bean>
+```
+
+### 3) Shiro
+
+Or it can be defined in a `shiro.ini` file:
+
+```properties
+[main]
+callbackFilter = org.pac4j.jee.filter.CallbackFilter
+callbackFilter.config = $config
+
+[urls]
+/callback = callbackFilter
 ```
 
 The default internal components of the `CallbackFilter` are: `JEESessionStore.INSTANCE`, `JEEHttpActionAdapter.INSTANCE`, `DefaultCallbackLogic.INSTANCE` and `JEEContextFactory.INSTANCE`.
