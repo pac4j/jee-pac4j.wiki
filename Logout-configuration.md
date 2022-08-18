@@ -4,6 +4,8 @@ You need to define a logout endpoint using the `LogoutFilter` to handle logout.
 
 The available options can be set via setters and servlet parameters. Yet, there is no `config` servlet parameter, the `configFactory` servlet parameter may be used instead to define a [configuration](/pac4j/jee-pac4j/wiki/Security-configuration).
 
+### 1) `web.xml`
+
 The `LogoutFilter` can be defined in the `web.xml` file:
 
 ```xml
@@ -20,6 +22,8 @@ The `LogoutFilter` can be defined in the `web.xml` file:
   <url-pattern>/logout</url-pattern>
 </filter-mapping>
 ```
+
+### 2) CDI
 
 or using CDI and the `org.pac4j.jee.util.FilterHelper`:
 
@@ -43,6 +47,22 @@ public class WebConfig {
         ...
     }
 }
+```
+
+### 3) Shiro
+
+Or it can be defined in a `shiro.ini` file:
+
+```properties
+[main]
+pac4jLogout = org.pac4j.jee.filter.LogoutFilter
+pac4jLogout.config = $config
+
+[urls]
+# Shiro logout:
+#/logout = logout
+# pac4j logout:
+/pac4jLogout = pac4jLogout
 ```
 
 The default internal components of the `LogoutFilter` are: `JEESessionStore.INSTANCE`, `JEEHttpActionAdapter.INSTANCE`, `DefaultLogoutLogic.INSTANCE` and `JEEContextFactory.INSTANCE`.
