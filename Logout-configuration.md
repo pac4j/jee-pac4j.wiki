@@ -7,7 +7,8 @@ The available options can be set via setters and servlet parameters.
 
 ### 1) `web.xml`
 
-Yet, there is no `config` servlet parameter, the `configFactory` servlet parameter may be used instead to define a [configuration](/pac4j/jee-pac4j/wiki/Security-configuration).
+Yet, there is no `config` servlet parameter, the `configFactory` servlet parameter may be used instead to define a [configuration](/pac4j/jee-pac4j/wiki/Security-configuration).  
+The `configFactory` servlet parameter must be defined at least for one filter: it will be shared with other filters.
 
 The `LogoutFilter` can be defined in the `web.xml` file:
 
@@ -57,9 +58,43 @@ public class WebConfig {
 
 It can be defined as a simple JEE filter via Spring:
 
+```java
+    @Bean
+    public FilterRegistrationBean logoutFilter() {
+        final LogoutFilter filter = new LogoutFilter(config(), "/?defaulturlafterlogout");
+        filter.setDestroySession(true);
+        final FilterRegistrationBean registrationBean = new FilterRegistrationBean();
+        registrationBean.setFilter(filter);
+        registrationBean.addUrlPatterns("/pac4jLogout");
+        return registrationBean;
+    }
+```
+
 
 ### 4) Spring Security
 
+It can be defined in a Java configuration like any Spring Security filter:
+
+```java
+    @Configuration
+    @Order(6)
+    public static class LogoutWebSecurityConfigurationAdapter extends WebSecurityConfigurerAdapter {
+
+        @Autowired
+        private Config config;
+
+        protected void configure(final HttpSecurity http) throws Exception {
+
+            final LogoutFilter logoutFilter = new LogoutFilter(config, "/?defaulturlafterlogout");
+            logoutFilter.setDestroySession(true);
+
+            http
+                    .antMatcher("/pac4jLogout")
+                    .addFilterBefore(logoutFilter, BasicAuthenticationFilter.class)
+                    .csrf().disable();
+        }
+    }
+```
 
 
 ### 5) Shiro
