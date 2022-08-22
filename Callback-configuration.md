@@ -7,7 +7,8 @@ The available options can be set via setters and servlet parameters.
 
 ### 1) `web.xml`
 
-Yet, there is no `config` servlet parameter, the `configFactory` servlet parameter may be used instead to define a [configuration](/pac4j/jee-pac4j/wiki/Security-configuration).
+Yet, there is no `config` servlet parameter, the `configFactory` servlet parameter may be used instead to define a [configuration](/pac4j/jee-pac4j/wiki/Security-configuration).  
+The `configFactory` servlet parameter must be defined at least for one filter: it will be shared with other filters.
 
 The `CallbackFilter` can be defined in the `web.xml` file:
 
