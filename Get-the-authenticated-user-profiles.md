@@ -5,7 +5,7 @@ In particular it is possible to retrieve a `Principal` via `getUserPrincipal()` 
 
 ### 2) Using the `ProfileManager`
 
-Alternatively, you can get the profile of the authenticated user using the `ProfileManager`.
+Alternatively, you can get the profile of the authenticated user using the `ProfileManager` (or `SpringSecurity(Reactive)ProfileManager` in a Spring Security (reactive) webapp or `ShiroProfileManager` in a Shiro webapp).
 
 **>> Read the [documentation](http://www.pac4j.org/docs/profile-manager.html) of the `ProfileManager` component**.
 
@@ -17,7 +17,7 @@ ProfileManager manager = new ProfileManager(context);
 Optional<UserProfile> profile = manager.getProfile();
 ```
 
-or
+or using CDI (JEE):
 
 ```java
 @Named
