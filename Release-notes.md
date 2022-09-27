@@ -1,5 +1,9 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 7.1.0**:
+- Use a smart builder for `SecurityFilter`
+- Update to pac4j v5.6.0
+
 **Version 7.0.0**:
 - Update to pac4j v5.4 and split into two modules: `javaee-pac4j` (based on `pac4j-javaee`) and `jakartaee-pac4j`(based on `pac4j-jakartaee`)
 
