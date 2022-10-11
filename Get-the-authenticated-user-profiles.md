@@ -13,7 +13,8 @@ Example:
 
 ```java
 WebContext context = new JEEContext(request, response);
-ProfileManager manager = new ProfileManager(context);
+SessionStore sessionStore = JEESessionStoreFactory.INSTANCE.newSessionStore(request, response);
+ProfileManager manager = new ProfileManager(context, sessionStore);
 Optional<UserProfile> profile = manager.getProfile();
 ```
 
@@ -26,6 +27,9 @@ public class ProfileView {
 
     @Inject
     private WebContext webContext;
+
+    @Inject
+    private SessionStore sessionStore;
 
     @Inject
     private ProfileManager profileManager;
