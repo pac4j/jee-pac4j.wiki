@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 8.0.0**:
+- Update to pac4j v6 and JDK 17
+
 **Version 7.1.0**:
 - Use a smart builder for `SecurityFilter`
 - Update to pac4j v5.6.0
