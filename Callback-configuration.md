@@ -129,6 +129,3 @@ callbackFilter.config = $config
 [urls]
 /callback = callbackFilter
 ```
-
-
-The default internal components of the `CallbackFilter` are: `JEESessionStore.INSTANCE`, `JEEHttpActionAdapter.INSTANCE`, `DefaultCallbackLogic.INSTANCE` and `JEEContextFactory.INSTANCE`.
