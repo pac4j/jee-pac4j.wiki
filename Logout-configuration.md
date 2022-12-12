@@ -112,5 +112,3 @@ pac4jLogout.config = $config
 # pac4j logout:
 /pac4jLogout = pac4jLogout
 ```
-
-The default internal components of the `LogoutFilter` are: `JEESessionStore.INSTANCE`, `JEEHttpActionAdapter.INSTANCE`, `DefaultLogoutLogic.INSTANCE` and `JEEContextFactory.INSTANCE`.
