@@ -117,6 +117,3 @@ saml2SecurityFilter.clients = SAML2Client
 [urls]
 /saml2/** = saml2SecurityFilter
 ```
-
-
-The default internal components of the `SecurityFilter` are: `JEESessionStore.INSTANCE`, `JEEHttpActionAdapter.INSTANCE`, `DefaultSecurityLogic.INSTANCE` and `JEEContextFactory.INSTANCE`.
