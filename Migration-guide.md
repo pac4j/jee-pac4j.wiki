@@ -1,3 +1,7 @@
+### -> 8.x
+
+Version 6.x of pac4j and JDK 17 are now required.
+
 ### -> 7.x
 
 The `pac4j-javaee` / `pac4j-jakartaee` artifact is pulled instead of the `pac4j-jee` artifact: JEE components are now in the `org.pac4j.jee` package.
