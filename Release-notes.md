@@ -1,6 +1,9 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
 **Version 8.0.1**:
+- Deprecate the `javaee-pac4j` module
+
+**Version 8.0.1**:
 - Make the `Config` injection optional (when using Shiro)
 
 **Version 8.0.0**:
