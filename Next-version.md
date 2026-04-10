@@ -1,4 +1,4 @@
-The next version 8.0.3-SNAPSHOT is under development.
+The next version 8.0.4-SNAPSHOT is under development.
 
 Maven artifacts are built via Github Actions and available in the Central Portal Snapshots repository. This repository must be added in the Maven `pom.xml` file for example:
 
