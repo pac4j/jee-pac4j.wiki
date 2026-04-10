@@ -1,6 +1,9 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
-**Version 8.0.1**:
+**Version 8.0.3**:
+- Rework OSGi packaging
+
+**Version 8.0.2**:
 - Deprecate the `javaee-pac4j` module
 
 **Version 8.0.1**:
