@@ -1,6 +1,6 @@
 You need to define the security configuration (authentication and authorization mechanisms) in a `Config` component.
 
-**>> Read the [documentation](http://www.pac4j.org/docs/config.html) of the `Config` component**.
+**>> Read the [documentation](https://www.pac4j.org/docs/config.html) of the `Config` component**.
 
 ### 1) It can be built via a configuration factory (`org.pac4j.core.config.ConfigFactory`):
 
@@ -9,7 +9,7 @@ public class DemoConfigFactory implements ConfigFactory {
 
     @Override
     public Config build(final Object... parameters) {
-        final SAML2ClientConfiguration cfg = new SAML2ClientConfiguration("resource:samlKeystore.jks", "pac4j-demo-passwd", "pac4j-demo-passwd", "resource:testshib-providers.xml");
+        final SAML2Configuration cfg = new SAML2Configuration("resource:samlKeystore.jks", "pac4j-demo-passwd", "pac4j-demo-passwd", "resource:testshib-providers.xml");
         cfg.setMaximumAuthenticationLifetime(3600);
         cfg.setServiceProviderEntityId("http://localhost:8080/callback?client_name=SAML2Client");
         cfg.setServiceProviderMetadataPath(new File("sp-metadata.xml").getAbsolutePath());
@@ -26,10 +26,10 @@ public class DemoConfigFactory implements ConfigFactory {
                 directBasicAuthClient, new AnonymousClient(), casProxy);
 
         final Config config = new Config(clients);
-        config.addAuthorizer("admin", new RequireAnyRoleAuthorizer<>("ROLE_ADMIN"));
+        config.addAuthorizer("admin", new RequireAnyRoleAuthorizer("ROLE_ADMIN"));
         config.addAuthorizer("custom", new CustomAuthorizer());
-        config.addAuthorizer("mustBeAnon", new IsAnonymousAuthorizer<>("/?mustBeAnon"));
-        config.addAuthorizer("mustBeAuth", new IsAuthenticatedAuthorizer<>("/?mustBeAuth"));
+        config.addAuthorizer("mustBeAnon", new IsAnonymousAuthorizer("/?mustBeAnon"));
+        config.addAuthorizer("mustBeAuth", new IsAuthenticatedAuthorizer("/?mustBeAuth"));
         config.addMatcher("excludedPath", new PathMatcher().excludeRegex("^/facebook/notprotected\\.jsp$"));
         return config;
     }
@@ -66,7 +66,7 @@ public class SecurityConfig {
         oidcConfiguration.setUseNonce(true);
         oidcConfiguration.addCustomParam("prompt", "consent");
         final GoogleOidcClient oidcClient = new GoogleOidcClient(oidcConfiguration);
-        oidcClient.setAuthorizationGenerator((ctx, profile) -> { profile.addRole("ROLE_ADMIN"); return profile; });
+        oidcClient.setAuthorizationGenerator((ctx, profile) -> { profile.addRole("ROLE_ADMIN"); return Optional.of(profile); });
 
         final FormClient jsfFormClient = new FormClient(
                 "http://localhost:8080/jsfLoginForm.action",
@@ -103,7 +103,7 @@ public class SecurityConfig {
 }
 ```
 
-See a [full example here](https://github.com/pac4j/j2e-pac4j-cdi-demo/blob/master/src/main/java/org/pac4j/demo/jee/SecurityConfig.java).
+See a [full example here](https://github.com/pac4j/jee-pac4j-cdi-demo/blob/master/src/main/java/org/pac4j/demo/jee/SecurityConfig.java).
 
 
 ### 3) Or it can be defined in a Spring way
@@ -122,7 +122,7 @@ See a [full example here](https://github.com/pac4j/j2e-pac4j-cdi-demo/blob/maste
     <property name="authorizationGenerator" ref="roleAdminAuthGenerator" />
 </bean>
 
-<bean id="samlConfig" class="org.pac4j.saml.client.SAML2ClientConfiguration">
+<bean id="samlConfig" class="org.pac4j.saml.config.SAML2Configuration">
     <property name="keystorePath" value="resource:samlKeystore.jks" />
     <property name="keystorePassword" value="pac4j-demo-passwd" />
     <property name="privateKeyPassword" value="pac4j-demo-passwd" />
@@ -174,8 +174,8 @@ See a [full example here](https://github.com/pac4j/j2e-pac4j-cdi-demo/blob/maste
     <property name="matchers">
         <map>
             <entry key="excludedPath">
-                <bean class="org.pac4j.core.matching.PathMatcher">
-                    <constructor-arg name="regexpPath" value="^/facebook/notprotected\.jsp$" />
+                <bean class="org.pac4j.core.matching.matcher.PathMatcher">
+                    <property name="excludedPattern" value="^/facebook/notprotected\.jsp$" />
                 </bean>
             </entry>
         </map>
@@ -186,7 +186,7 @@ See a [full example here](https://github.com/pac4j/j2e-pac4j-cdi-demo/blob/maste
 **Example of a Java class configuration:**
 
 ```java
-@onfiguration
+@Configuration
 public class Pac4jConfig {
 
     ...

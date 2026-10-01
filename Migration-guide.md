@@ -1,3 +1,19 @@
+### -> 8.0.4
+
+CDI injection of `WebContext`, `SessionStore` and `ProfileManager` now works outside JSF using
+`HttpServletResponseFilter`. Annotation scanning registers this filter automatically when the library
+is in `WEB-INF/lib`. If scanning is disabled, register it before components that inject the response
+or a pac4j web context. See [CDI outside JSF](https://github.com/pac4j/jee-pac4j/wiki/Get-the-authenticated-user-profiles#3-cdi-outside-jsf-804).
+The existing FacesContext fallback remains available to JSF applications.
+
+`FilterHelper` now enables asynchronous operations when `DispatcherType.ASYNC` is supplied.
+An explicit Boolean parameter overrides this default. Request-only mappings remain synchronous
+unless explicitly enabled. See [asynchronous requests](https://github.com/pac4j/jee-pac4j/wiki/Apply-security#6-asynchronous-requests-804).
+
+CDI-produced profile managers now receive the `Config`, allowing expired profiles to be renewed.
+Applications building the library with Java 23+ benefit from explicit Lombok annotation processing;
+applications consuming the published JAR need no additional compiler configuration.
+
 ### -> 8.x
 
 Version 6.x of pac4j and JDK 17 are now required.

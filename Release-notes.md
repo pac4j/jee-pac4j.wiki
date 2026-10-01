@@ -1,5 +1,14 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 8.0.4** (October 1, 2026):
+
+- Update to pac4j 6.5.9.
+- Add `HttpServletResponseFilter` to support CDI response, web context and profile manager production outside JSF, while retaining the JSF fallback.
+- Supply the configuration to CDI-produced `ProfileManager` instances so expired profiles can be renewed.
+- Enable asynchronous operations when `FilterHelper` maps a filter to `DispatcherType.ASYNC`, and allow an explicit Boolean to override asynchronous support.
+- Configure Lombok annotation processing explicitly for builds with Java 23+; validate the Java EE and Jakarta EE modules on Java 17 and 25.
+- Add regression tests for both modules and complete the Javadoc.
+
 **Version 8.0.3**:
 - Rework OSGi packaging
 

@@ -1,6 +1,6 @@
 You need to define a callback endpoint using the `CallbackFilter` only for web applications (that is for `IndirectClient`). The callback endpoint must not be protected.
 
-**>> Read the [documentation](http://www.pac4j.org/docs/callback-endpoint.html) to understand its behavior and the available options.**
+**>> Read the [documentation](https://www.pac4j.org/docs/callback-endpoint.html) to understand its behavior and the available options.**
 
 The available options can be set via setters and servlet parameters.
 
@@ -71,7 +71,7 @@ or using dependency injection via Spring, you can define the `CallbackFilter` as
 and the specific bean in the `application-context.xml` file:
 
 ```xml
-<bean id="callbackFilter" class="org.pac4j.j2e.filter.CallbackFilter">
+<bean id="callbackFilter" class="org.pac4j.jee.filter.CallbackFilter">
   <property name="defaultUrl" value="/" />
 </bean>
 ```
@@ -92,7 +92,11 @@ It can be defined as a simple JEE filter via Spring:
     }
 ```
 
-### 4) Spring Security
+### 4) Spring Security 5 (Java EE)
+
+The following example uses the legacy `WebSecurityConfigurerAdapter` API with `javaee-pac4j`.
+Spring Security 6+ uses Jakarta APIs and `SecurityFilterChain` beans instead; see the
+[Spring Security Java configuration documentation](https://docs.spring.io/spring-security/reference/servlet/configuration/java.html).
 
 It can be defined in a Java configuration like any Spring Security filter:
 

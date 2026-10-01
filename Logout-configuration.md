@@ -1,6 +1,6 @@
 You need to define a logout endpoint using the `LogoutFilter` to handle logout.
 
-**>> Read the [documentation](http://www.pac4j.org/docs/logout-endpoint.html) to understand its behavior and the available options.**
+**>> Read the [documentation](https://www.pac4j.org/docs/logout-endpoint.html) to understand its behavior and the available options.**
 
 The available options can be set via setters and servlet parameters.
 
@@ -15,7 +15,7 @@ The `LogoutFilter` can be defined in the `web.xml` file:
 ```xml
 <filter>
   <filter-name>logoutFilter</filter-name>
-  <filter-class>org.pac4j.j2e.filter.LogoutFilter</filter-class>
+  <filter-class>org.pac4j.jee.filter.LogoutFilter</filter-class>
   <init-param>
     <param-name>defaultUrl</param-name>
     <param-value>/urlAfterLogout</param-value>
@@ -71,7 +71,11 @@ It can be defined as a simple JEE filter via Spring:
 ```
 
 
-### 4) Spring Security
+### 4) Spring Security 5 (Java EE)
+
+The following example uses the legacy `WebSecurityConfigurerAdapter` API with `javaee-pac4j`.
+Spring Security 6+ uses Jakarta APIs and `SecurityFilterChain` beans instead; see the
+[Spring Security Java configuration documentation](https://docs.spring.io/spring-security/reference/servlet/configuration/java.html).
 
 It can be defined in a Java configuration like any Spring Security filter:
 
